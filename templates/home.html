@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>AccuKnox Django Trainee Assignment</h1>
+<p class="muted">Django Signals (three questions) and a Python <code>Rectangle</code> class.</p>
+
+<h2>Django Signals</h2>
+<ul>
+  <li><a href="{% url 'sync-demo' %}">Question 1</a> &ndash; are signals synchronous or asynchronous by default?</li>
+  <li><a href="{% url 'thread-demo' %}">Question 2</a> &ndash; do signals run in the same thread as the caller?</li>
+  <li><a href="{% url 'transaction-demo' %}">Question 3</a> &ndash; do signals run in the same database transaction as the caller?</li>
+</ul>
+<p>Each page runs its demo and shows the numbers it measured, so the answer comes from the run
+that just happened.</p>
+
+<h2>Rectangle class</h2>
+<p>The class lives in <code>rectangle_demo/rectangle.py</code>. Iterating over it yields
+<code>{'length': ...}</code> first and <code>{'width': ...}</code> second.</p>
+
+<h2>Everything in the terminal</h2>
+<p><code>python manage.py demos</code> runs all four demos and prints the same evidence.
+<code>python manage.py test</code> runs the tests.</p>
+{% endblock %}

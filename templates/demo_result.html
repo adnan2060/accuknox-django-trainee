@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block content %}
+<p class="muted">{{ question }} &middot; <a href="{% url 'home' %}">back to the start page</a></p>
+<h1>{{ title }}</h1>
+
+<div class="verdict {% if not worked %}bad{% endif %}">
+  <strong>Answer:</strong> {{ verdict }}
+</div>
+
+<h2>What this run measured</h2>
+<ul>
+  {% for line in lines %}
+    <li>{{ line }}</li>
+  {% endfor %}
+</ul>
+
+<p class="muted">The handler code is in <code>signals_demo/signals.py</code>.</p>
+{% endblock %}
